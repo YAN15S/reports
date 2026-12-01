@@ -1,6 +1,12 @@
 {
   "reports": [
     {
+      "file": "cooling-blanket_other_winners_2026-10-16.html",
+      "title": "cooling blanket - Other Winners",
+      "date": "2026-12-01 13:44:22",
+      "type": "winners"
+    },
+    {
       "file": "collagen-peptide-serum_other_winners_2026-11-12.html",
       "title": "collagen peptide serum - Other Winners",
       "date": "2026-12-01 13:44:15",
@@ -292,12 +298,6 @@
       "file": "creatine-gummy_other_winners_2026-09-27.html",
       "title": "creatine gummy - Other Winners",
       "date": "2026-11-01 13:35:16",
-      "type": "winners"
-    },
-    {
-      "file": "cooling-blanket_other_winners_2026-10-16.html",
-      "title": "cooling blanket - Other Winners",
-      "date": "2026-11-01 13:35:11",
       "type": "winners"
     },
     {

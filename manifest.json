@@ -1,6 +1,12 @@
 {
   "reports": [
     {
+      "file": "c15-fatty-acid_other_winners_2026-11-01.html",
+      "title": "c15 fatty acid - Other Winners",
+      "date": "2027-01-01 13:32:58",
+      "type": "winners"
+    },
+    {
       "file": "belly-massager_other_winners_2026-11-01.html",
       "title": "belly massager - Other Winners",
       "date": "2027-01-01 13:32:54",
@@ -154,12 +160,6 @@
       "file": "cervical-traction-device_other_winners_2026-11-08.html",
       "title": "cervical traction device - Other Winners",
       "date": "2026-12-01 13:43:59",
-      "type": "winners"
-    },
-    {
-      "file": "c15-fatty-acid_other_winners_2026-11-01.html",
-      "title": "c15 fatty acid - Other Winners",
-      "date": "2026-12-01 13:43:50",
       "type": "winners"
     },
     {

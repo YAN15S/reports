@@ -1,6 +1,12 @@
 {
   "reports": [
     {
+      "file": "senior-dog-nad_other_winners_2026-11-01.html",
+      "title": "senior dog nad - Other Winners",
+      "date": "2027-01-01 13:34:29",
+      "type": "winners"
+    },
+    {
       "file": "senior-dog-cognitive-support_other_winners_2026-10-19.html",
       "title": "senior dog cognitive support - Other Winners",
       "date": "2027-01-01 13:34:25",
@@ -142,12 +148,6 @@
       "file": "texturizing-powder_other_winners_2026-11-01.html",
       "title": "texturizing powder - Other Winners",
       "date": "2026-12-01 13:46:27",
-      "type": "winners"
-    },
-    {
-      "file": "senior-dog-nad_other_winners_2026-11-01.html",
-      "title": "senior dog nad - Other Winners",
-      "date": "2026-12-01 13:46:21",
       "type": "winners"
     },
     {

@@ -1,6 +1,12 @@
 {
   "reports": [
     {
+      "file": "kitchen-composter_other_winners_2026-11-12.html",
+      "title": "kitchen composter - Other Winners",
+      "date": "2027-01-01 13:33:46",
+      "type": "winners"
+    },
+    {
       "file": "hydrogen-water-tablets_other_winners_2026-07-11.html",
       "title": "hydrogen water tablets - Other Winners",
       "date": "2027-01-01 13:33:42",
@@ -154,12 +160,6 @@
       "file": "knee-massager_other_winners_2026-10-17.html",
       "title": "knee massager - Other Winners",
       "date": "2026-12-01 13:45:16",
-      "type": "winners"
-    },
-    {
-      "file": "kitchen-composter_other_winners_2026-11-12.html",
-      "title": "kitchen composter - Other Winners",
-      "date": "2026-12-01 13:45:08",
       "type": "winners"
     },
     {
